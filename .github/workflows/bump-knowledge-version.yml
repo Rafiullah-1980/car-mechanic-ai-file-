@@ -1,0 +1,43 @@
+name: Auto bump knowledge version
+
+# Runs when you edit knowledge.json on GitHub. It raises "version" by 1 for you.
+on:
+  push:
+    branches: [main]
+    paths: [knowledge.json]
+
+permissions:
+  contents: write
+
+jobs:
+  bump:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Validate JSON and bump version
+        run: |
+          python3 - <<'PY'
+          import json, subprocess
+          cur = json.load(open('knowledge.json', encoding='utf-8'))   # fails the run if the JSON is broken
+          assert isinstance(cur.get('notes'), list), 'notes must be a list'
+          try:
+              prev = json.loads(subprocess.check_output(['git', 'show', 'HEAD^:knowledge.json']))
+              prev_version = int(prev.get('version', 0))
+          except Exception:
+              prev_version = 0
+          cur['version'] = max(prev_version + 1, int(cur.get('version', 0)))
+          with open('knowledge.json', 'w', encoding='utf-8') as f:
+              json.dump(cur, f, indent=2, ensure_ascii=False)
+              f.write('\n')
+          print('version is now', cur['version'])
+          PY
+      - name: Commit the new version
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add knowledge.json
+          git diff --cached --quiet || git commit -m "Auto bump knowledge version"
+          git push
