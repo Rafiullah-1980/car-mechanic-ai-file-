@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "notes": [
+    {
+      "id": "svc_oil",
+      "lang": "en",
+      "title": "Engine oil and oil filter",
+      "keywords": "oil change engine oil filter service interval",
+      "everyKm": 10000,
+      "text": "Typical interval is 5000 to 10000 km depending on the oil type. Your owner's manual has the exact value for this car."
+    },
+    {
+      "id": "svc_air",
+      "lang": "en",
+      "title": "Air filter",
+      "keywords": "air filter service interval intake",
+      "everyKm": 20000,
+      "text": "Typical interval is about 20000 km, sooner on dusty roads. Check it by eye at every oil change."
+    },
+    {
+      "id": "svc_brakefluid",
+      "lang": "en",
+      "title": "Brake fluid",
+      "keywords": "brake fluid service interval flush",
+      "everyKm": 40000,
+      "text": "Brake fluid absorbs water over time. Many makers say every 2 years or about 40000 km. Have a professional do this."
+    },
+    {
+      "id": "svc_coolant",
+      "lang": "en",
+      "title": "Coolant",
+      "keywords": "coolant antifreeze radiator service interval",
+      "everyKm": 40000,
+      "text": "Typical interval is 2 to 5 years or 40000 to 80000 km depending on the coolant type. Never open a hot radiator cap."
+    },
+    {
+      "id": "svc_plugs",
+      "lang": "en",
+      "title": "Spark plugs",
+      "keywords": "spark plugs ignition misfire service interval",
+      "everyKm": 40000,
+      "text": "Copper plugs often last about 30000 to 40000 km, iridium plugs much longer. Check the manual."
+    },
+    {
+      "id": "svc_timing",
+      "lang": "en",
+      "title": "Timing belt",
+      "keywords": "timing belt cam belt service interval",
+      "everyKm": 100000,
+      "text": "Many engines need a new timing belt at 80000 to 120000 km. A broken belt can destroy the engine, so do not postpone it. Check the manual."
+    },
+    {
+      "id": "tip_battery",
+      "lang": "en",
+      "title": "Weak battery signs",
+      "keywords": "battery slow crank dead start clicking terminals",
+      "text": "Slow cranking, clicking, dim lights and corroded terminals point to a weak battery or loose or dirty terminals. Clean and tighten the terminals first, then have the battery load-tested."
+    },
+    {
+      "id": "tip_overheat",
+      "lang": "en",
+      "title": "Engine overheating",
+      "keywords": "overheating temperature gauge hot steam coolant",
+      "text": "If the temperature gauge is high, stop safely and switch the engine off. Do not open the radiator cap while hot. Low coolant, a stuck thermostat or a failed fan are common causes."
+    },
+    {
+      "id": "tip_brakenoise",
+      "lang": "en",
+      "title": "Squealing brakes",
+      "keywords": "brake squeal noise grinding pads",
+      "text": "A high squeal often means worn brake pads. A grinding noise means the pads are finished and the discs can be damaged. Have the brakes checked soon. Brakes are safety-critical."
+    },
+    {
+      "id": "tip_checkengine",
+      "lang": "en",
+      "title": "Check engine light",
+      "keywords": "check engine light mil warning lamp",
+      "text": "A steady light means a fault was stored; read the OBD code. A flashing light means an active misfire that can damage the catalytic converter, so reduce speed and get it checked quickly."
+    }
+  ]
+}
