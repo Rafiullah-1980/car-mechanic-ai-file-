@@ -1,0 +1,3 @@
+## Optional: submitting answer summaries (add this section to privacy.html)
+
+If you tap "Submit summary to improve the app" and then Submit, the app keeps a short summary (the question and the start of the answer, with e-mail addresses, phone numbers, links, VIN-like and plate-like text removed) and the car type (make, model, year). It is sent to a Google Form when you tap "Update knowledge". Name, phone, e-mail, location, mileage, plate, VIN and photos are never sent. Nothing is sent unless you submit it. The developer reviews submissions and may use useful ones, without any personal information, in the public knowledge file. Submissions are processed by Google Forms under Google's privacy policy. To ask for removal, contact the developer at the address on this page.
