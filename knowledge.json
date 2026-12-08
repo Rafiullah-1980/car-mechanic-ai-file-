@@ -1,207 +1,228 @@
 {
-  "version": 6,
-  "notes": [
-    {
-      "id": "svc_oil",
-      "lang": "en",
-      "title": "Engine oil and oil filter",
-      "keywords": "oil change engine oil filter service interval",
-      "everyKm": 10000,
-      "text": "Typical interval is 5000 to 10000 km depending on the oil type. Your owner's manual has the exact value for this car."
-    },
-    {
-      "id": "svc_air",
-      "lang": "en",
-      "title": "Air filter",
-      "keywords": "air filter service interval intake",
-      "everyKm": 20000,
-      "text": "Typical interval is about 20000 km, sooner on dusty roads. Check it by eye at every oil change."
-    },
-    {
-      "id": "svc_brakefluid",
-      "lang": "en",
-      "title": "Brake fluid",
-      "keywords": "brake fluid service interval flush",
-      "everyKm": 40000,
-      "text": "Brake fluid absorbs water over time. Many makers say every 2 years or about 40000 km. Have a professional do this."
-    },
-    {
-      "id": "svc_coolant",
-      "lang": "en",
-      "title": "Coolant",
-      "keywords": "coolant antifreeze radiator service interval",
-      "everyKm": 40000,
-      "text": "Typical interval is 2 to 5 years or 40000 to 80000 km depending on the coolant type. Never open a hot radiator cap."
-    },
-    {
-      "id": "svc_plugs",
-      "lang": "en",
-      "title": "Spark plugs",
-      "keywords": "spark plugs ignition misfire service interval",
-      "everyKm": 40000,
-      "text": "Copper plugs often last about 30000 to 40000 km, iridium plugs much longer. Check the manual."
-    },
-    {
-      "id": "svc_timing",
-      "lang": "en",
-      "title": "Timing belt",
-      "keywords": "timing belt cam belt service interval",
-      "everyKm": 100000,
-      "text": "Many engines need a new timing belt at 80000 to 120000 km. A broken belt can destroy the engine, so do not postpone it. Check the manual."
-    },
-    {
-      "id": "tip_battery",
-      "lang": "en",
-      "title": "Weak battery signs",
-      "keywords": "battery slow crank dead start clicking terminals",
-      "text": "Slow cranking, clicking, dim lights and corroded terminals point to a weak battery or loose or dirty terminals. Clean and tighten the terminals first, then have the battery load-tested."
-    },
-    {
-      "id": "tip_overheat",
-      "lang": "en",
-      "title": "Engine overheating",
-      "keywords": "overheating temperature gauge hot steam coolant",
-      "text": "If the temperature gauge is high, stop safely and switch the engine off. Do not open the radiator cap while hot. Low coolant, a stuck thermostat or a failed fan are common causes."
-    },
-    {
-      "id": "tip_brakenoise",
-      "lang": "en",
-      "title": "Squealing brakes",
-      "keywords": "brake squeal noise grinding pads",
-      "text": "A high squeal often means worn brake pads. A grinding noise means the pads are finished and the discs can be damaged. Have the brakes checked soon. Brakes are safety-critical."
-    },
-    {
-      "id": "tip_checkengine",
-      "lang": "en",
-      "title": "Check engine light",
-      "keywords": "check engine light mil warning lamp",
-      "text": "A steady light means a fault was stored; read the OBD code. A flashing light means an active misfire that can damage the catalytic converter, so reduce speed and get it checked quickly."
-    },
-    {
-      "id": "body_front_bumper",
-      "lang": "all",
-      "title": "Front bumper",
-      "keywords": "front bumper fascia bumper cover",
-      "text": "The front bumper cover is mostly plastic and hides a metal or foam impact beam. Cracks or loose clips are common after minor knocks. Check for hidden damage behind it, such as bent mounts, parking sensor wiring or radiator and condenser damage."
-    },
-    {
-      "id": "body_back_bumper",
-      "lang": "all",
-      "title": "Rear bumper",
-      "keywords": "back bumper rear bumper",
-      "text": "The rear bumper cover hides an impact beam and often parking sensors. After a knock, check that the cover sits flush, the sensors still work and the boot or trunk closes evenly."
-    },
-    {
-      "id": "body_hood",
-      "lang": "all",
-      "title": "Hood (bonnet)",
-      "keywords": "hood bonnet",
-      "text": "The hood must latch fully, and a second safety catch should hold it if the main latch fails. Dents, a bent hinge or a loose latch can stop it closing properly. Do not drive with a hood that does not latch."
-    },
-    {
-      "id": "body_door",
-      "lang": "all",
-      "title": "Doors",
-      "keywords": "front door back door door panel left door right door",
-      "text": "Door damage often affects the hinges, the latch, the window mechanism and the side-impact beam. Check that the door closes evenly and the gaps match the neighbouring panels. A door that is hard to close can mean bent hinges."
-    },
-    {
-      "id": "body_glass",
-      "lang": "all",
-      "title": "Windshield and windows",
-      "keywords": "windshield front glass back glass window rear window",
-      "text": "Chips in the windshield can spread into cracks, especially with temperature changes. Small chips are often repairable if fixed early. A crack in the driver's view needs professional attention."
-    },
-    {
-      "id": "body_lights",
-      "lang": "all",
-      "title": "Headlights and tail lights",
-      "keywords": "headlight front light back light tail light taillight lamp",
-      "text": "Cracked or water-filled lamp housings, a dim beam or a flickering bulb can be a bulb, wiring, a seal or a connector fault. Working headlights and brake lights are required for safe driving."
-    },
-    {
-      "id": "body_mirror",
-      "lang": "all",
-      "title": "Mirrors",
-      "keywords": "left mirror right mirror side mirror wing mirror",
-      "text": "A loose, cracked or electrically dead side mirror can be a broken glass, a damaged housing or a wiring or switch fault. A loose mirror reduces visibility, so fix it soon."
-    },
-    {
-      "id": "body_wheel",
-      "lang": "all",
-      "title": "Wheels and tyres",
-      "keywords": "wheel tyre tire rim alloy",
-      "text": "Check wheels for bends, cracks, curb damage and uneven tyre wear. A bent rim can cause vibration at speed and slow air loss. Uneven wear can point to alignment or suspension problems."
-    },
-    {
-      "id": "body_trunk",
-      "lang": "all",
-      "title": "Trunk, tailgate and boot",
-      "keywords": "trunk tailgate boot liftgate",
-      "text": "If the trunk or tailgate does not close fully, check the latch, the strikers and the hinges or gas struts. Water inside the boot can come from worn seals or a leaking tail light."
-    },
-    {
-      "id": "body_fender",
-      "lang": "all",
-      "title": "Fender, quarter panel and rocker panel",
-      "keywords": "fender wing quarter panel rocker panel sill",
-      "text": "These panels cover the wheel arches and the sides of the car. Rust near the wheel arches and sills can spread behind the paint, so treat early. Dents here can hide bent structure after a collision."
-    },
-    {
-      "id": "body_grille",
-      "lang": "all",
-      "title": "Grille and roof",
-      "keywords": "grille roof license plate number plate",
-      "text": "The grille protects the radiator and condenser and lets air through. Broken grille slats can let debris hit the radiator. Roof damage can mean leaks around seals or trim."
-    },
-    {
-      "id": "dmg_dent",
-      "lang": "all",
-      "title": "Dent",
-      "keywords": "dent dented dints",
-      "text": "A dent is a pushed-in area of the panel. Small dents with unbroken paint are often fixed by paintless dent repair. Sharp creases, stretched metal or cracked paint usually need bodywork. Check behind the panel for hidden damage."
-    },
-    {
-      "id": "dmg_scratch",
-      "lang": "all",
-      "title": "Scratch",
-      "keywords": "scratch scratched scuff scrape",
-      "text": "Light scratches only in the clear coat can often be polished out. If you can feel the scratch with a fingernail, or you see primer or bare metal, it needs paint, because bare metal will rust."
-    },
-    {
-      "id": "dmg_cracked",
-      "lang": "all",
-      "title": "Cracked part",
-      "keywords": "crack cracked cracking split",
-      "text": "A cracked plastic part such as a bumper or lamp housing usually needs replacing or professional plastic repair. A cracked windshield, wheel or suspension part is a safety issue. Do not drive with a cracked wheel or suspension part."
-    },
-    {
-      "id": "dmg_corrosion",
-      "lang": "all",
-      "title": "Corrosion (rust)",
-      "keywords": "corrosion rust rusty rusting",
-      "text": "Surface rust can be sanded, treated and repainted. Rust that has bubbled the paint or made holes has spread under the surface and needs bodywork. Rust on brake lines, suspension mounts or structural parts is a safety problem and needs a mechanic."
-    },
-    {
-      "id": "dmg_flaking",
-      "lang": "all",
-      "title": "Flaking paint",
-      "keywords": "flaking peeling paint lacquer clear coat",
-      "text": "Peeling clear coat or flaking paint is often caused by sun, poor earlier paint work or rust underneath. Unprotected metal will rust, so the area needs sanding, priming and repainting."
-    },
-    {
-      "id": "dmg_paint_chip",
-      "lang": "all",
-      "title": "Paint chip",
-      "keywords": "paint chip chipped stone chip",
-      "text": "Stone chips expose primer or metal and can start rust. Touch-up paint after cleaning the chip helps. Deep or many chips on the front panels need a repaint of the area."
-    },
-    {
-      "id": "dmg_broken_missing",
-      "lang": "all",
-      "title": "Broken or missing part",
-      "keywords": "broken part missing part broken missing",
-      "text": "A broken or missing trim, clip, light or mirror part should be replaced with a matching part. Missing parts near the engine, wheels or brakes can be a safety risk, so inspect the area for further damage."
-    }
-  ]
+ "version": 20261208,
+ "notes": [
+  {
+   "id": "svc_oil",
+   "lang": "en",
+   "title": "Engine oil and oil filter",
+   "keywords": "oil change engine oil filter service interval",
+   "everyKm": 10000,
+   "text": "Typical interval is 5000 to 10000 km depending on the oil type. Your owner's manual has the exact value for this car."
+  },
+  {
+   "id": "svc_air",
+   "lang": "en",
+   "title": "Air filter",
+   "keywords": "air filter service interval intake",
+   "everyKm": 20000,
+   "text": "Typical interval is about 20000 km, sooner on dusty roads. Check it by eye at every oil change."
+  },
+  {
+   "id": "svc_brakefluid",
+   "lang": "en",
+   "title": "Brake fluid",
+   "keywords": "brake fluid service interval flush",
+   "everyKm": 40000,
+   "text": "Brake fluid absorbs water over time. Many makers say every 2 years or about 40000 km. Have a professional do this."
+  },
+  {
+   "id": "svc_coolant",
+   "lang": "en",
+   "title": "Coolant",
+   "keywords": "coolant antifreeze radiator service interval",
+   "everyKm": 40000,
+   "text": "Typical interval is 2 to 5 years or 40000 to 80000 km depending on the coolant type. Never open a hot radiator cap."
+  },
+  {
+   "id": "svc_plugs",
+   "lang": "en",
+   "title": "Spark plugs",
+   "keywords": "spark plugs ignition misfire service interval",
+   "everyKm": 40000,
+   "text": "Copper plugs often last about 30000 to 40000 km, iridium plugs much longer. Check the manual."
+  },
+  {
+   "id": "svc_timing",
+   "lang": "en",
+   "title": "Timing belt",
+   "keywords": "timing belt cam belt service interval",
+   "everyKm": 100000,
+   "text": "Many engines need a new timing belt at 80000 to 120000 km. A broken belt can destroy the engine, so do not postpone it. Check the manual."
+  },
+  {
+   "id": "tip_battery",
+   "lang": "en",
+   "title": "Weak battery signs",
+   "keywords": "battery slow crank dead start clicking terminals",
+   "text": "Slow cranking, clicking, dim lights and corroded terminals point to a weak battery or loose or dirty terminals. Clean and tighten the terminals first, then have the battery load-tested."
+  },
+  {
+   "id": "tip_overheat",
+   "lang": "en",
+   "title": "Engine overheating",
+   "keywords": "overheating temperature gauge hot steam coolant",
+   "text": "If the temperature gauge is high, stop safely and switch the engine off. Do not open the radiator cap while hot. Low coolant, a stuck thermostat or a failed fan are common causes."
+  },
+  {
+   "id": "tip_brakenoise",
+   "lang": "en",
+   "title": "Squealing brakes",
+   "keywords": "brake squeal noise grinding pads",
+   "text": "A high squeal often means worn brake pads. A grinding noise means the pads are finished and the discs can be damaged. Have the brakes checked soon. Brakes are safety-critical."
+  },
+  {
+   "id": "tip_checkengine",
+   "lang": "en",
+   "title": "Check engine light",
+   "keywords": "check engine light mil warning lamp",
+   "text": "A steady light means a fault was stored; read the OBD code. A flashing light means an active misfire that can damage the catalytic converter, so reduce speed and get it checked quickly."
+  },
+  {
+   "id": "body_front_bumper",
+   "lang": "all",
+   "title": "Front bumper",
+   "keywords": "front bumper fascia bumper cover",
+   "text": "The front bumper cover is mostly plastic and hides a metal or foam impact beam. Cracks or loose clips are common after minor knocks. Check for hidden damage behind it, such as bent mounts, parking sensor wiring or radiator and condenser damage."
+  },
+  {
+   "id": "body_back_bumper",
+   "lang": "all",
+   "title": "Rear bumper",
+   "keywords": "back bumper rear bumper",
+   "text": "The rear bumper cover hides an impact beam and often parking sensors. After a knock, check that the cover sits flush, the sensors still work and the boot or trunk closes evenly."
+  },
+  {
+   "id": "body_hood",
+   "lang": "all",
+   "title": "Hood (bonnet)",
+   "keywords": "hood bonnet",
+   "text": "The hood must latch fully, and a second safety catch should hold it if the main latch fails. Dents, a bent hinge or a loose latch can stop it closing properly. Do not drive with a hood that does not latch."
+  },
+  {
+   "id": "body_door",
+   "lang": "all",
+   "title": "Doors",
+   "keywords": "front door back door door panel left door right door",
+   "text": "Door damage often affects the hinges, the latch, the window mechanism and the side-impact beam. Check that the door closes evenly and the gaps match the neighbouring panels. A door that is hard to close can mean bent hinges."
+  },
+  {
+   "id": "body_glass",
+   "lang": "all",
+   "title": "Windshield and windows",
+   "keywords": "windshield front glass back glass window rear window",
+   "text": "Chips in the windshield can spread into cracks, especially with temperature changes. Small chips are often repairable if fixed early. A crack in the driver's view needs professional attention."
+  },
+  {
+   "id": "body_lights",
+   "lang": "all",
+   "title": "Headlights and tail lights",
+   "keywords": "headlight front light back light tail light taillight lamp",
+   "text": "Cracked or water-filled lamp housings, a dim beam or a flickering bulb can be a bulb, wiring, a seal or a connector fault. Working headlights and brake lights are required for safe driving."
+  },
+  {
+   "id": "body_mirror",
+   "lang": "all",
+   "title": "Mirrors",
+   "keywords": "left mirror right mirror side mirror wing mirror",
+   "text": "A loose, cracked or electrically dead side mirror can be a broken glass, a damaged housing or a wiring or switch fault. A loose mirror reduces visibility, so fix it soon."
+  },
+  {
+   "id": "body_wheel",
+   "lang": "all",
+   "title": "Wheels and tyres",
+   "keywords": "wheel tyre tire rim alloy",
+   "text": "Check wheels for bends, cracks, curb damage and uneven tyre wear. A bent rim can cause vibration at speed and slow air loss. Uneven wear can point to alignment or suspension problems."
+  },
+  {
+   "id": "body_trunk",
+   "lang": "all",
+   "title": "Trunk, tailgate and boot",
+   "keywords": "trunk tailgate boot liftgate",
+   "text": "If the trunk or tailgate does not close fully, check the latch, the strikers and the hinges or gas struts. Water inside the boot can come from worn seals or a leaking tail light."
+  },
+  {
+   "id": "body_fender",
+   "lang": "all",
+   "title": "Fender, quarter panel and rocker panel",
+   "keywords": "fender wing quarter panel rocker panel sill",
+   "text": "These panels cover the wheel arches and the sides of the car. Rust near the wheel arches and sills can spread behind the paint, so treat early. Dents here can hide bent structure after a collision."
+  },
+  {
+   "id": "body_grille",
+   "lang": "all",
+   "title": "Grille and roof",
+   "keywords": "grille roof license plate number plate",
+   "text": "The grille protects the radiator and condenser and lets air through. Broken grille slats can let debris hit the radiator. Roof damage can mean leaks around seals or trim."
+  },
+  {
+   "id": "dmg_dent",
+   "lang": "all",
+   "title": "Dent",
+   "keywords": "dent dented dints",
+   "text": "A dent is a pushed-in area of the panel. Small dents with unbroken paint are often fixed by paintless dent repair. Sharp creases, stretched metal or cracked paint usually need bodywork. Check behind the panel for hidden damage."
+  },
+  {
+   "id": "dmg_scratch",
+   "lang": "all",
+   "title": "Scratch",
+   "keywords": "scratch scratched scuff scrape",
+   "text": "Light scratches only in the clear coat can often be polished out. If you can feel the scratch with a fingernail, or you see primer or bare metal, it needs paint, because bare metal will rust."
+  },
+  {
+   "id": "dmg_cracked",
+   "lang": "all",
+   "title": "Cracked part",
+   "keywords": "crack cracked cracking split",
+   "text": "A cracked plastic part such as a bumper or lamp housing usually needs replacing or professional plastic repair. A cracked windshield, wheel or suspension part is a safety issue. Do not drive with a cracked wheel or suspension part."
+  },
+  {
+   "id": "dmg_corrosion",
+   "lang": "all",
+   "title": "Corrosion (rust)",
+   "keywords": "corrosion rust rusty rusting",
+   "text": "Surface rust can be sanded, treated and repainted. Rust that has bubbled the paint or made holes has spread under the surface and needs bodywork. Rust on brake lines, suspension mounts or structural parts is a safety problem and needs a mechanic."
+  },
+  {
+   "id": "dmg_flaking",
+   "lang": "all",
+   "title": "Flaking paint",
+   "keywords": "flaking peeling paint lacquer clear coat",
+   "text": "Peeling clear coat or flaking paint is often caused by sun, poor earlier paint work or rust underneath. Unprotected metal will rust, so the area needs sanding, priming and repainting."
+  },
+  {
+   "id": "dmg_paint_chip",
+   "lang": "all",
+   "title": "Paint chip",
+   "keywords": "paint chip chipped stone chip",
+   "text": "Stone chips expose primer or metal and can start rust. Touch-up paint after cleaning the chip helps. Deep or many chips on the front panels need a repaint of the area."
+  },
+  {
+   "id": "dmg_broken_missing",
+   "lang": "all",
+   "title": "Broken or missing part",
+   "keywords": "broken part missing part broken missing",
+   "text": "A broken or missing trim, clip, light or mirror part should be replaced with a matching part. Missing parts near the engine, wheels or brakes can be a safety risk, so inspect the area for further damage."
+  },
+  {
+   "id": "user_RhmqQGAT",
+   "lang": "en",
+   "title": "belt",
+   "keywords": "belt",
+   "text": "Hello! Because you only mentioned \"belt,\" I am not quite sure which belt you are asking about (serpentine belt, timing belt, seatbelt, etc.) or what problem you are experiencing. However, assuming you mean an under-the-hood belt that is making noise (like a squealing sound) or looks worn, here is how we can look at it safely. ### What to Check First (Cheapest and Safest) 1. **Visual Inspection (Free):** * **Safety First:** Make sure the engine is **completely off**, the keys are out of the ignition, and the engine is cool so you don't burn your hands. * Look at the rubber belts under the hood "
+  },
+  {
+   "id": "user_Ar4FzwX8",
+   "lang": "en",
+   "title": "[photo]",
+   "keywords": "[photo]",
+   "text": "I am sorry, but the photo is very blurry and hard to identify clearly. It looks like a small metallic or mesh object, but it is impossible to tell if it is a car part (like a filter screen or a cap) or a personal item. Because I cannot clearly see what the object is or what vehicle part it might belong to, I am unsure what could be wrong with it or your car. Could you please share a clearer, well-lit photo and let me know where this was found on or near the vehicle? That will help me give you much better advice on what to check first!"
+  },
+  {
+   "id": "user_AYyrBji2",
+   "lang": "en",
+   "title": "sound of shock so sorb",
+   "keywords": "sound of shock so sorb",
+   "text": "It sounds like you are hearing a noise related to your shock absorbers or suspension! Clunks, rattles, or squeaks from the suspension are pretty common, especially as cars get older or drive over bumpy roads. Here are the possible causes in simple words, starting with the cheapest and safest things for you to check first: ### What to Check First (Cheapest and Safest) 1. Loose items in the trunk or cabin: • Why: Sometimes things rolling around in the trunk, a spare tire that isn't bolted down tight, or items in the glove box sound exactly like a bad shock absorber when you hit a bump. • Check: "
+  }
+ ]
 }
