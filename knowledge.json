@@ -1,291 +1,291 @@
 {
- "version": 20261210,
- "notes": [
-  {
-   "id": "svc_oil",
-   "lang": "en",
-   "title": "Engine oil and oil filter",
-   "keywords": "oil change engine oil filter service interval change engine oil soon time for oil change car needs an oil change oil change reminder light on when to change my oil engine needs new oil موتر کا تیل تبدیل کرنا ہے نیا انجن آئل गाड़ी का तेल बदलना है नया इंजन ऑयल تغيير زيت المحرك موعد تغيير الزيت cambiar el aceite del motor toca cambiar el aceite",
-   "everyKm": 10000,
-   "text": "Typical interval is 5000 to 10000 km depending on the oil type. Your owner's manual has the exact value for this car."
-  },
-  {
-   "id": "svc_air",
-   "lang": "en",
-   "title": "Air filter",
-   "keywords": "air filter service interval intake dirty engine filter clogged air box needs a new air filter engine air box looks dirty change dirty air cleaner dusty engine filter ہوا کا گندا فلٹر نیا ایئر فلٹر گंदा एयर फिल्टर नया एयर फिल्टर فلتر الهواء متسخ تغيير فلتر الهواء filtro de aire sucio cambiar filtro de aire",
-   "everyKm": 20000,
-   "text": "Typical interval is about 20000 km, sooner on dusty roads. Check it by eye at every oil change."
-  },
-  {
-   "id": "svc_brakefluid",
-   "lang": "en",
-   "title": "Brake fluid",
-   "keywords": "brake fluid service interval flush mushy brake pedal brakes feel spongy need brake fluid flushed soft brake pedal feel low brake fluid warning brakes not stopping well بریک کا تیل تبدیل کرنا بریک اسپنجی ہو گئی ہیں ब्रेक का तेल बदलना ब्रेक पैडल स्पंजी है تغيير سائل الفرامل الفرامل إسفنجية líquido de frenos viejo pedal de freno esponjoso",
-   "everyKm": 40000,
-   "text": "Brake fluid absorbs water over time. Many makers say every 2 years or about 40000 km. Have a professional do this."
-  },
-  {
-   "id": "svc_coolant",
-   "lang": "en",
-   "title": "Coolant",
-   "keywords": "coolant antifreeze radiator service interval engine running too hot car is overheating fast coolant level is low needs engine coolant flush radiator fluid is low car temperature gauge high ریڈی ایٹر کا پانی گرم کولنٹ تبدیل کرنا ہے गाड़ी गर्म हो रही है कूलेंट बदलना है مستوى سائل التبريد منخفض السيارة تسخن بسرعة el carro se calienta cambiar el anticongelante",
-   "everyKm": 40000,
-   "text": "Typical interval is 2 to 5 years or 40000 to 80000 km depending on the coolant type. Never open a hot radiator cap."
-  },
-  {
-   "id": "svc_plugs",
-   "lang": "en",
-   "title": "Spark plugs",
-   "keywords": "spark plugs ignition misfire service interval car is misfiring a lot engine sputtering when starting rough idle shaking car hard to start engine needs new ignition plugs car losing power accelerating گاड़ी جھٹکے لے رہی ہے اسپارک پلگ تبدیل کرنے ہیں गाड़ी झटका दे रही है स्पार्क प्लग बदलना है السيارة تقطع في السير تغيير شمعات الإشعال el carro da tirones cambiar bujías del carro",
-   "everyKm": 40000,
-   "text": "Copper plugs often last about 30000 to 40000 km, iridium plugs much longer. Check the manual."
-  },
-  {
-   "id": "svc_timing",
-   "lang": "en",
-   "title": "Timing belt",
-   "keywords": "timing belt cam belt service interval engine makes ticking noise time to change front belt motor needs service soon snapped belt under hood car won't start at all clicking noise from motor وقت پرانی بیلٹ بدلیں موٹر کی بیلٹ ٹٹ گئی गाड़ी की बेल्ट बदलनी है انجن اسٹार्ट نہیں ہو رہا cambiar correa del motor ruido raro en el motor",
-   "everyKm": 100000,
-   "text": "Many engines need a new timing belt at 80000 to 120000 km. A broken belt can destroy the engine, so do not postpone it. Check the manual."
-  },
-  {
-   "id": "tip_battery",
-   "lang": "en",
-   "title": "Weak battery signs",
-   "keywords": "battery slow crank dead start clicking terminals car struggles to start lights are very dim clicking sound when starting battery is totally dead slow turning key start white powder on plugs گاڑی اسٹार्ट نہیں ہو رہی بیٹری بالکل ختم ہے गाड़ी चालू नहीं हो रही लाइट्स बहुत मद्धम हैं el carro no prende bateria sin carga",
-   "text": "Slow cranking, clicking, dim lights and corroded terminals point to a weak battery or loose or dirty terminals. Clean and tighten the terminals first, then have the battery load-tested."
-  },
-  {
-   "id": "tip_overheat",
-   "lang": "en",
-   "title": "Engine overheating",
-   "keywords": "overheating temperature gauge hot steam coolant smoke coming from hood temperature gauge in red car getting too hot hot steam under bonnet engine smells very hot coolant leaking on floor گاڑی گرم ہو رہی ہے انجن سے دھواں نکل رہا ہے गाड़ी बहुत गर्म हो गई इंजन से धुआँ निकल रहा है el carro se calienta saliendo humo del motor",
-   "text": "If the temperature gauge is high, stop safely and switch the engine off. Do not open the radiator cap while hot. Low coolant, a stuck thermostat or a failed fan are common causes."
-  },
-  {
-   "id": "tip_brakenoise",
-   "lang": "en",
-   "title": "Squealing brakes",
-   "keywords": "brake squeal noise grinding pads screeching when stopping car metal scraping sound braking loud squeal on stop brakes making harsh noise grinding when pressing pedal car takes longer to stop بریک لگاتے وقت آواز بریک سے چرچراہٹ ब्रेक में आवाज़ आ रही है गाड़ी रुकते वक्त चीखती है frenos chillando fuerte ruido a fierro al frenar",
-   "text": "A high squeal often means worn brake pads. A grinding noise means the pads are finished and the discs can be damaged. Have the brakes checked soon. Brakes are safety-critical."
-  },
-  {
-   "id": "tip_checkengine",
-   "lang": "en",
-   "title": "Check engine light",
-   "keywords": "check engine light mil warning lamp orange light on dash blinking dashboard symbol engine icon stays on car computer warning light yellow motor sign lit dashboard error symbol on ڈیش بورڈ پر پیلی بتی انجن کی بتی جل رہی ہے गाड़ी में पीली बत्ती डैशबोर्ड पर लाइट जली luz de motor encendida foco parpadeando en tablero",
-   "text": "A steady light means a fault was stored; read the OBD code. A flashing light means an active misfire that can damage the catalytic converter, so reduce speed and get it checked quickly."
-  },
-  {
-   "id": "body_front_bumper",
-   "lang": "all",
-   "title": "Front bumper",
-   "keywords": "front bumper fascia bumper cover front plastic hanging loose pushed in front nose cracked front plastic part loose front cover after hit front bumper scraping ground bent plastic on front آگے کا حصہ ٹوٹ گیا بمپر لٹک رہا ہے आगे का बम्पर ढीला है गाड़ी का अगला हिस्सा दबा parachoques delantero flojo frente del carro agrietado",
-   "text": "The front bumper cover is mostly plastic and hides a metal or foam impact beam. Cracks or loose clips are common after minor knocks. Check for hidden damage behind it, such as bent mounts, parking sensor wiring or radiator and condenser damage."
-  },
-  {
-   "id": "body_back_bumper",
-   "lang": "all",
-   "title": "Rear bumper",
-   "keywords": "back bumper rear bumper rear plastic pushed in back bumper hanging down trunk won't close right sensors not working back loose rear plastic part back end got bumped پچھلا بمپر باہر ہے ڈگی بند نہیں ہو رہی पीछे का बम्पर टूटा डग्गी बंद होने में दिक्कत parachoques trasero flojo baúl no cierra bien",
-   "text": "The rear bumper cover hides an impact beam and often parking sensors. After a knock, check that the cover sits flush, the sensors still work and the boot or trunk closes evenly."
-  },
-  {
-   "id": "body_hood",
-   "lang": "all",
-   "title": "Hood (bonnet)",
-   "keywords": "hood bonnet bonnet won't click shut front cover pops open hood stuck half way bent metal front cover bonnet latch broken off front lid won't lock bonnet بند نہیں ہو رہا سامنے کا ڈھکن کھلا ہے बोनट बंद नहीं हो रहा आगे का ढक्कन खुला el capo no cierra tapa del motor abierta",
-   "text": "The hood must latch fully, and a second safety catch should hold it if the main latch fails. Dents, a bent hinge or a loose latch can stop it closing properly. Do not drive with a hood that does not latch."
-  },
-  {
-   "id": "body_door",
-   "lang": "all",
-   "title": "Doors",
-   "keywords": "front door back door door panel left door right door door won't shut right door feels stuck window won't roll down door is sagging hard to close door door alignment looks off دروازہ بند نہیں ہو رہا دروازہ جام ہو گیا ہے دروازہ ٹھیک سے بند نہیں ہوتا دروازہ خراب ہو گیا ہے باب السيارة لا يغلق الباب عاقد ولا ينطبق la puerta no cierra bien la puerta está caida",
-   "text": "Door damage often affects the hinges, the latch, the window mechanism and the side-impact beam. Check that the door closes evenly and the gaps match the neighbouring panels. A door that is hard to close can mean bent hinges."
-  },
-  {
-   "id": "body_glass",
-   "lang": "all",
-   "title": "Windshield and windows",
-   "keywords": "windshield front glass back glass window rear window chip in front glass crack on windscreen star on windshield broken front glass crack right in my view bullseye on windshield شیشے پر کٹ لگ گیا ہے فرنٹ شیشہ ٹوٹ گیا ہے سکرین پر کریک آ گیا ہے شیشے میں دراڑ ہے شرخ في الزجاج الأمامي كسر في زجاج السيارة el parabrisas está agrietado piedra rompió el vidrio",
-   "text": "Chips in the windshield can spread into cracks, especially with temperature changes. Small chips are often repairable if fixed early. A crack in the driver's view needs professional attention."
-  },
-  {
-   "id": "body_lights",
-   "lang": "all",
-   "title": "Headlights and tail lights",
-   "keywords": "headlight front light back light tail light taillight lamp headlight is flickering water inside headlight light is too dim bulb keeps blinking tail light full of water front light not bright ہیڈلائٹ میں پانی ہے لائٹ ٹمٹما رہی ہے بلب خراب ہو گیا ہے لائٹ مدہم ہو گئی ہے المصباح به ماء الضوء يرف ويهتز la luz parpadea agua dentro del foco",
-   "text": "Cracked or water-filled lamp housings, a dim beam or a flickering bulb can be a bulb, wiring, a seal or a connector fault. Working headlights and brake lights are required for safe driving."
-  },
-  {
-   "id": "body_mirror",
-   "lang": "all",
-   "title": "Mirrors",
-   "keywords": "left mirror right mirror side mirror wing mirror side mirror is loose glass is broken off mirror won't adjust hanging side mirror electric mirror dead mirror is wobbling سائیڈ مرر ہل رہا ہے سیشا ٹوٹ گیا ہے سائیڈ مرر لٹک رہا ہے مرر کام نہیں کر رہا المرايا الجانبية مهزوزة المرايا لا تعمل كهربائياً el espejo está flojo espejo lateral roto",
-   "text": "A loose, cracked or electrically dead side mirror can be a broken glass, a damaged housing or a wiring or switch fault. A loose mirror reduces visibility, so fix it soon."
-  },
-  {
-   "id": "body_wheel",
-   "lang": "all",
-   "title": "Wheels and tyres",
-   "keywords": "wheel tyre tire rim alloy steering shakes fast losing air slowly hit a curb hard tire worn unevenly wheel is bent car vibrates at speed ٹائر گھس گیا ہے پہیہ ٹیڑھا ہو گیا ہے گاڑی کانپتی ہے تیز چلنے پر ہوا نکل رہی ہے الإطار مائل السيارة تهتز على السرعة la rueda está doblada el volante vibra",
-   "text": "Check wheels for bends, cracks, curb damage and uneven tyre wear. A bent rim can cause vibration at speed and slow air loss. Uneven wear can point to alignment or suspension problems."
-  },
-  {
-   "id": "body_trunk",
-   "lang": "all",
-   "title": "Trunk, tailgate and boot",
-   "keywords": "trunk tailgate boot liftgate boot won't latch trunk won't stay up water in the back tailgate won't close wet carpet in trunk boot is leaking ڈگی بند نہیں ہو رہی پچھلا دروازہ نہیں رکتا ڈگی میں پانی آ گیا ہے پیچھے سے پانی لیک ہے شنطة السيارة لا تغلق تسريب مماء في الصندوق la cajuela no cierra agua en la cajuela",
-   "text": "If the trunk or tailgate does not close fully, check the latch, the strikers and the hinges or gas struts. Water inside the boot can come from worn seals or a leaking tail light."
-  },
-  {
-   "id": "body_fender",
-   "lang": "all",
-   "title": "Fender, quarter panel and rocker panel",
-   "keywords": "fender wing quarter panel rocker panel sill rust near the wheel dent on side panel paint is bubbling scratch above tire metal is rusting out bump on side of car زنگ لگ گیا ہے سائیڈ پر ڈینٹ ہے پینٹ خراب ہو رہا ہے ٹائر کے اوپر زنگ صدأ في هيكل السيارة تجسيم وصدمة في الجنب óxido en la rueda golpe en la salpicadera",
-   "text": "These panels cover the wheel arches and the sides of the car. Rust near the wheel arches and sills can spread behind the paint, so treat early. Dents here can hide bent structure after a collision."
-  },
-  {
-   "id": "body_grille",
-   "lang": "all",
-   "title": "Grille and roof",
-   "keywords": "grille roof license plate number plate broken front mesh missing plastic slats hole in front grill roof is leaking water water dripping from top loose roof trim آگے والی جالی ٹوٹ گئی ہے چھت سے پانی ٹپک رہا ہے فرنٹ گریل ٹوٹ گئی چھت کی سیل خراب ہے شبكة السيارة مكسورة تسريب من سقف السيارة la parrilla está rota goteras en el techo",
-   "text": "The grille protects the radiator and condenser and lets air through. Broken grille slats can let debris hit the radiator. Roof damage can mean leaks around seals or trim."
-  },
-  {
-   "id": "dmg_dent",
-   "lang": "all",
-   "title": "Dent",
-   "keywords": "dent dented dints pushed in metal spot something hit my door body panel got pushed in ugly hole in door bump on car side metal got pressed in ڈور اندر سے دب گیا گاड़ी پر اندر کی طرف گھساؤ दरवाजा अंदर दब गया है गाड़ी पर गड्ढा सा पड़ गया طبع مطفأة في الباب انبعاج في جسم السيارة golpe en la puerta la lata esta undida",
-   "text": "A dent is a pushed-in area of the panel. Small dents with unbroken paint are often fixed by paintless dent repair. Sharp creases, stretched metal or cracked paint usually need bodywork. Check behind the panel for hidden damage."
-  },
-  {
-   "id": "dmg_scratch",
-   "lang": "all",
-   "title": "Scratch",
-   "keywords": "scratch scratched scuff scrape line on paint surface key mark on door something scraped my paint thin mark on side ugly line on car paint got scraped off گاड़ी پر لکیر پڑ گئی رنگ پر کھرچ کا نشان गाड़ी पर खरोंच लग गई पेंट पर लाइन आ गई خربشة على الدهان خدش في البوية rayón en la pintura marca de llave",
-   "text": "Light scratches only in the clear coat can often be polished out. If you can feel the scratch with a fingernail, or you see primer or bare metal, it needs paint, because bare metal will rust."
-  },
-  {
-   "id": "dmg_cracked",
-   "lang": "all",
-   "title": "Cracked part",
-   "keywords": "crack cracked cracking split broken plastic part split in bumper crack on front light broken glass window split piece on front crack in plastic cover بمپر میں دراڑ آ گئی ٹوٹا ہوا پلاسٹک کا حصہ बंपर में दरार आ गई प्लास्टिक का हिस्सा टूटा كسر في الصدام شرخ في الزجاج pieza rota enfrente grieta en el parachoques",
-   "text": "A cracked plastic part such as a bumper or lamp housing usually needs replacing or professional plastic repair. A cracked windshield, wheel or suspension part is a safety issue. Do not drive with a cracked wheel or suspension part."
-  },
-  {
-   "id": "dmg_corrosion",
-   "lang": "all",
-   "title": "Corrosion (rust)",
-   "keywords": "corrosion rust rusty rusting red spots on metal brown stuff on bottom metal looks eaten away orange dust on body car is turning brown rusty spots appearing گاड़ी کو زنگ لگ گیا سرخ دھبے لوہے پر गाड़ी में जंग लग गया लोहे पर भूरा रंग صدأ في الهيكل تآكل المعدن óxido en el coche partes con herrumbre",
-   "text": "Surface rust can be sanded, treated and repainted. Rust that has bubbled the paint or made holes has spread under the surface and needs bodywork. Rust on brake lines, suspension mounts or structural parts is a safety problem and needs a mechanic."
-  },
-  {
-   "id": "dmg_flaking",
-   "lang": "all",
-   "title": "Flaking paint",
-   "keywords": "flaking peeling paint lacquer clear coat paint is peeling off color coming off in flakes shiny coat is peeling paint falling off in sheets top coat is chipping color is sliding off رنگ اکھڑ رہا ہے پپڑی بن کر رنگ اتر رہا पेंटपपड़ी बनकर उतर रहा رنگ چھوٹ رہا ہے تقشر البوية الطلاء يتقشر la pintura se despega se cae la pintura",
-   "text": "Peeling clear coat or flaking paint is often caused by sun, poor earlier paint work or rust underneath. Unprotected metal will rust, so the area needs sanding, priming and repainting."
-  },
-  {
-   "id": "dmg_paint_chip",
-   "lang": "all",
-   "title": "Paint chip",
-   "keywords": "paint chip chipped stone chip small dot of missing paint little stone mark tiny spot with no paint pebble chipped my paint small bare metal dot little paint missing spot رنگ کا چھوٹا سا حصہ اڑا پتھر لگنے سے رنگ اترا छोटा सा रंग उکھڑ گیا पत्थर से पेंट निकला نقرة في الدهان تقشير صغير في البوية chispazo en la pintura pedacito de pintura sin color",
-   "text": "Stone chips expose primer or metal and can start rust. Touch-up paint after cleaning the chip helps. Deep or many chips on the front panels need a repaint of the area."
-  },
-  {
-   "id": "dmg_broken_missing",
-   "lang": "all",
-   "title": "Broken or missing part",
-   "keywords": "broken part missing part broken missing missing piece from side broken light cover something fell off outside missing plastic cover broken side mirror piece piece fell off door کوئی حصہ غائب ہے ٹوٹا ہوا یا غائب حصہ کوئی چیز ٹوٹ کر گر گئی पार्ट गायब है قطعة مفقودة جزء مكسور أو ضائع pieza rota o perdida falta una parte",
-   "text": "A broken or missing trim, clip, light or mirror part should be replaced with a matching part. Missing parts near the engine, wheels or brakes can be a safety risk, so inspect the area for further damage."
-  },
-  {
-   "id": "user_RhmqQGAT",
-   "lang": "en",
-   "title": "belt",
-   "keywords": "belt engine belt makes noise squealing sound when starting rubber band under hood squeaks car engine is whistling loud squeak from engine belt is making noise انجن سے چرچراہٹ کی آواز بیلٹ شور مچا رہی ہے इंजन से आवाज आ रही है बेल्ट आवाज़ कर रही है صوت صرير من المحرك سير المحرك يصدر صوت la correa suena ruido chirriante del motor",
-   "text": "Hello! Because you only mentioned \"belt,\" I am not quite sure which belt you are asking about (serpentine belt, timing belt, seatbelt, etc.) or what problem you are experiencing. However, assuming you mean an under-the-hood belt that is making noise (like a squealing sound) or looks worn, here is how we can look at it safely. ### What to Check First (Cheapest and Safest) 1. **Visual Inspection (Free):** * **Safety First:** Make sure the engine is **completely off**, the keys are out of the ignition, and the engine is cool so you don't burn your hands. * Look at the rubber belts under the hood "
-  },
-  {
-   "id": "user_Ar4FzwX8",
-   "lang": "en",
-   "title": "[photo]",
-   "keywords": "[photo] found a random metal piece what is this mystery object found this under my seat strange thing fell out unknown metal part in car found a tiny metal cap کوئی نامعلوم دھاتی چیز ملی ہے گاڑی میں یہ کیا گر گیا अचानक कोई धातु का टुकड़ा मिला गाड़ी के अंदर यह क्या है قطعة معدنية غريبة في السيارة وجدت هذا الشيء تحت المقعد encontré una pieza metálica extraña qué es este objeto misterioso",
-   "text": "I am sorry, but the photo is very blurry and hard to identify clearly. It looks like a small metallic or mesh object, but it is impossible to tell if it is a car part (like a filter screen or a cap) or a personal item. Because I cannot clearly see what the object is or what vehicle part it might belong to, I am unsure what could be wrong with it or your car. Could you please share a clearer, well-lit photo and let me know where this was found on or near the vehicle? That will help me give you much better advice on what to check first!"
-  },
-  {
-   "id": "user_AYyrBji2",
-   "lang": "en",
-   "title": "sound of shock so sorb",
-   "keywords": "sound of shock so sorb bumpy ride and hitting bumps creaking noise over speed bumps rattling sound going over holes car bounces a lot now knocking sound from underneath squeaking when going over bumps گاڑی بہت زیادہ اچھلتی ہے گڑھوں میں گاڑی سے آواز آتی ہے गाड़ी बहुत ज्यादा उछल रही है खराब रास्तों पर खटर-पटर आवाज صوت طقطقة عند المطبات السيارة تهتز بقوة في الحفر el coche reza mucho ruido extraño al pasar baches",
-   "text": "It sounds like you are hearing a noise related to your shock absorbers or suspension! Clunks, rattles, or squeaks from the suspension are pretty common, especially as cars get older or drive over bumpy roads. Here are the possible causes in simple words, starting with the cheapest and safest things for you to check first: ### What to Check First (Cheapest and Safest) 1. Loose items in the trunk or cabin: • Why: Sometimes things rolling around in the trunk, a spare tire that isn't bolted down tight, or items in the glove box sound exactly like a bad shock absorber when you hit a bump. • Check: "
-  },
-  {
-   "id": "user_gaU7JjFT",
-   "lang": "en",
-   "title": "chain belt",
-   "keywords": "chain belt rubber band under the hood broken engine band front engine strap broken noisy loop under hood snapped rubber loop engine rubber ring broken انجن کے نیچے والا ربڑ بینڈ گاڑی کا ربڑ والا پٹہ इंजन के नीचे का रबर बैंड गाड़ी की रबर वाली पट्टी حزام المطاط تحت غطاء المحرك قطع سير المحرك الرئيسي banda de goma rota correa del motor rota",
-   "text": "Hello! I would be happy to help, but \"chain belt\" can mean a few different things depending on your car. Could you please clarify what you mean? For example: • Are you talking about a timing chain (the metal chain inside the engine that keeps the internal parts moving together)? • Are you talking about a serpentine belt or drive belt (the rubber belt you can see when you open the hood that runs things like the alternator and AC)? • Or does your car have a CVT transmission belt/chain? Also, what is your car doing? Is it making a rattling noise, squealing, or having trouble running? Once you let"
-  },
-  {
-   "id": "user_uy3MvLYN",
-   "lang": "ur",
-   "title": "پانی",
-   "keywords": "پانی water leaking under the car engine is overheating fast where is water going wet spot under the engine radiator is empty again ac is leaking water inside گاڑی میں پانی ختم ہو رہا ہے انجن بہت زیادہ گرم ہو گیا ہے गाड़ी का पानी खत्म हो रहा है इंजन बहुत ज्यादा गर्म है تسريب ماء تحت السيارة ارتفاع حرارة المحرك ونقص الماء el coche pierde agua el motor se calienta mucho",
-   "text": "آپ نے صرف \"پانی\" لکھا ہے، اس لیے مجھے پوری طرح سمجھ نہیں آئی کہ آپ گاڑی میں پانی کے کس مسئلے کے بارے میں پوچھ رہے ہیں۔ غالباً آپ کا مطلب گاڑی کے ریڈی ایٹر (Radiator) میں پانی کم ہونا، انجن کا گرم ہونا، یا اے سی (AC) سے پانی ٹپکنا ہو سکتا ہے۔ چونکہ میں ایک محتاط مکینک کا مددگار ہوں، اس لیے میں آپ کو کچھ آسان اور سستے چیک بتاتا ہوں جو آپ خود کر سکتے ہیں: پہلے کیا چیک کریں (سب سے آسان اور مفت/سستے طریقے): 1. پانی کا لیول چیک کریں (جب انجن ٹھنڈا ہو): • گاڑی کا بونٹ کھولیں اور کولنٹ/پانی کی بوتل (Overflow tank) میں پانی کا لیول دیکھیں۔ • احتیاط: گرم انجن کا ڈھکن کبھی نہ کھولیں، ورنہ ابلتا ہوا پانی "
-  },
-  {
-   "id": "user_ziCgBpm3",
-   "lang": "en",
-   "title": "wheel",
-   "keywords": "wheel steering feels very loose tire looks totally flat strange bumping while driving wheel is making weird noises car shakes at high speed flat rubber on the road ٹائر بالکل بیٹھ گیا ہے گاڑی کا پہیہ لچک رہا ہے टायर की हवा निकल गई है गाड़ी का पहिया हिल रहा है الإطار فارغ من الهواء عجلة القيادة تهتز بقوة la rueda está desinflada el volante tiembla mucho",
-   "text": "Hello! Since your question just says \"wheel,\" it could mean a few different things—like a strange noise, a vibration, a flat tire, or something feeling loose. To help you figure it out, let’s start with the easiest, cheapest, and safest things you can check yourself right now. ### 1. Check the Tire Pressure (Cheapest & Easiest) • What could be wrong: Low tire pressure can make the car pull to one side, feel sluggish, or make a weird humming noise. • What to do: Use a tire pressure gauge (or stop by a gas station air pump) to check if all four tires are inflated to the correct pressure listed o"
-  },
-  {
-   "id": "user_iNCVD8Nu",
-   "lang": "en",
-   "title": "[photo]",
-   "keywords": "[photo] ripped cloth inside car broken seat belt strap torn fabric on seat loose threads in interior damaged strap in back ripped webbing on door سیٹ کی ٹوٹی ہوئی پٹی اندر سے کپڑا پھٹ گیا ہے सीट की टूटी हुई पट्टी अंदर से कपड़ा फट गया है حزام مقعد مقطوع قماش تالف داخل السيارة cinturón de seguridad roto tela rota por dentro",
-   "text": "Based on the provided image, it is very difficult to tell what part of a vehicle is being shown, as the photo is blurry and seems to focus on straps, rope, or possibly interior webbing rather than a clear car component. To be honest, I am completely unsure what I am looking at in this picture. Because the image is unclear, I cannot identify any specific damage or issue with the car."
-  },
-  {
-   "id": "user_QopUIcmf",
-   "lang": "en",
-   "title": "belt noise",
-   "keywords": "belt noise loud squealing under the hood chirping noise when starting car screeching sound from engine area rubber squeaking when accelerating high pitched noise from front engine makes bird noises انجن سے چیخنے کی آواز گاڑی شروع کرتے ہی شور इंजन से चीखने की आवाज गाड़ी स्टार्ट करते वक्त शोर صوت صرير مزعزع من المحرك صوت صفير تحت غطاء المحرك chirrido fuerte bajo el capó ruido de goma al acelerar",
-   "text": "Belt noise—usually a squeal, chirp, or squeak coming from under the hood—is a very common car issue. It usually means a rubber drive belt (often called the serpentine belt) is slipping, wearing out, or the parts that keep it tight are getting tired. Here are the possible causes in simple words: 1. A worn-out or stretched belt: Over time, rubber gets hard, cracks, or stretches out so it doesn't grip the pulleys tightly anymore. 2. A sticky or failing pulley: The belt spins around several wheels (pulleys) like the alternator or water pump. If one of those wheels has a bad bearing and is hard to "
-  },
-  {
-   "id": "user_olvRhVQA",
-   "lang": "en",
-   "title": "[photo]",
-   "keywords": "[photo] car sitting in the dirt blue car in sandy place parked in the desert front of my blue car car looks clean outside blue hatchback outdoors photo ریت میں کھڑی نیلی گاڑی صرف ایک صاف ستھری گاڑی रेत में खड़ी नीली गाड़ी साफ-सुथरी नीली कार की फोटो سيارة زرقاء في الصحراء صورة سيارة نظيفة من الخارج coche azul en la arena foto de mi coche limpio",
-   "text": "Based on a quick look at the photo, the car appears to be parked in a desert landscape. However, the image is taken from a distance and shows the front three-quarters of a clean blue hatchback in good overall condition. I am unsure if there is any actual mechanical or cosmetic damage visible in this particular shot, as it looks completely normal and intact."
-  },
-  {
-   "id": "user_5EocrS76",
-   "lang": "en",
-   "title": "spring",
-   "keywords": "spring Toyota vitz 2007 car makes a clunking noise one corner is sitting lower hearing strange banging noises car sagging on one side something feels broken underneath bumpy ride and strange sounds اچانک گاڑی سے کٹ کٹ کی آواز گاڑی ایک طرف سے نیچے ہے گاड़ी से आवाज आ रही है गाड़ी एक तरफ झुक गई है صوت طقطقة من تحت السيارة السيارة مائلة من جهة واحدة el carro suena feo abajo el coche esta mas bajo",
-   "text": "Toyota vitz 2007: Hey there, sounds like you are dealing with a suspension spring issue on your ride. When a spring acts up, you might hear clunking noises or notice the car sitting lower on one corner. Let us start with the easiest and cheapest check by looking underneath the car with a flashlight to see if you spot any broken metal coils or fluid leaking from the shocks. Next, take a quick peek at your tires to check if they are wearing out unevenly, which often happens when the suspension is out of whack. Sometimes it is just a loose plastic liner or a small pebble making strange noises near the wheel well. "
-  },
-  {
-   "id": "user_ghaLoYPs",
-   "lang": "en",
-   "title": "[photo]",
-   "keywords": "[photo] Toyota vitz 2007 big dent in the door body panel pushed inward metal is smashed in hit a pole and dented ugly bump on the side car body is pushed in گاڑی پر بہت بڑا ڈینٹ ہے دروازہ اندر کی طرف دب گیا ہے गाड़ी की बॉडी पर डेंट है दरवाजा अंदर की तरफ दब गया تطبيجة كبيرة في باب السيارة الصاج معدوم ومطبق للخارج el carro esta golpeado aqui tiene un rayon y abolladura",
-   "text": "Toyota vitz 2007: Hello there, friend. I am taking a look at your photo now. I can see a big dent right on the metal body panel here. To check things out safely and for free, just run your hand gently over the area to feel how deep the push really is. Sometimes a heavy bump or a tight parking squeeze can cause this kind of damage. I am not entirely sure if the paint is scratched or cracked underneath that cloth strap, so be careful looking closer. Since body panels help protect your car and keep its shape, you should take it to a professional auto body shop to get it fixed right."
-  },
-  {
-   "id": "user_DinaWMV-",
-   "lang": "en",
-   "title": "[photo]",
-   "keywords": "[photo] Toyota vitz 2007 accidentally sent the wrong picture took a picture of food uploaded a random photo sent a photo of jugs wrong image was sent accidentally uploaded table picture غلط تصویر اپ لوڈ ہو گئی یہ کھانے کی تصویر ہے गलत फोटो भेज दी मैंने यह खाने की तस्वीर है أرسلت الصورة الخطأ بالغلط صورت بالغلط طعام أو طاولة mande la foto equivocada esta es una foto erronea",
-   "text": "Toyota vitz 2007: Well now, friend, I am looking closely at your new photo here. To be honest, I do not see any car parts at all in this picture. It looks like you are just showing me a plastic jug sitting on a patterned bed or table with some food wrappers. I am not entirely sure why this photo was sent, since there is no vehicle or car trouble to check. If you did mean to snap a picture of your ride, try taking another one outside in good light. Drop me a line when you have a car question ready and we can check it together."
-  }
- ]
+  "version": 20261210,
+  "notes": [
+    {
+      "id": "svc_oil",
+      "lang": "en",
+      "title": "Engine oil and oil filter",
+      "keywords": "oil change engine oil filter service interval change engine oil soon time for oil change car needs an oil change oil change reminder light on when to change my oil engine needs new oil موتر کا تیل تبدیل کرنا ہے نیا انجن آئل गाड़ी का तेल बदलना है नया इंजन ऑयल تغيير زيت المحرك موعد تغيير الزيت cambiar el aceite del motor toca cambiar el aceite",
+      "everyKm": 10000,
+      "text": "Typical interval is 5000 to 10000 km depending on the oil type. Your owner's manual has the exact value for this car."
+    },
+    {
+      "id": "svc_air",
+      "lang": "en",
+      "title": "Air filter",
+      "keywords": "air filter service interval intake dirty engine filter clogged air box needs a new air filter engine air box looks dirty change dirty air cleaner dusty engine filter ہوا کا گندا فلٹر نیا ایئر فلٹر گंदा एयर फिल्टर नया एयर फिल्टर فلتر الهواء متسخ تغيير فلتر الهواء filtro de aire sucio cambiar filtro de aire",
+      "everyKm": 20000,
+      "text": "Typical interval is about 20000 km, sooner on dusty roads. Check it by eye at every oil change."
+    },
+    {
+      "id": "svc_brakefluid",
+      "lang": "en",
+      "title": "Brake fluid",
+      "keywords": "brake fluid service interval flush mushy brake pedal brakes feel spongy need brake fluid flushed soft brake pedal feel low brake fluid warning brakes not stopping well بریک کا تیل تبدیل کرنا بریک اسپنجی ہو گئی ہیں ब्रेक का तेल बदलना ब्रेक पैडल स्पंजी है تغيير سائل الفرامل الفرامل إسفنجية líquido de frenos viejo pedal de freno esponjoso",
+      "everyKm": 40000,
+      "text": "Brake fluid absorbs water over time. Many makers say every 2 years or about 40000 km. Have a professional do this."
+    },
+    {
+      "id": "svc_coolant",
+      "lang": "en",
+      "title": "Coolant",
+      "keywords": "coolant antifreeze radiator service interval engine running too hot car is overheating fast coolant level is low needs engine coolant flush radiator fluid is low car temperature gauge high ریڈی ایٹر کا پانی گرم کولنٹ تبدیل کرنا ہے गाड़ी गर्म हो रही है कूलेंट बदलना है مستوى سائل التبريد منخفض السيارة تسخن بسرعة el carro se calienta cambiar el anticongelante",
+      "everyKm": 40000,
+      "text": "Typical interval is 2 to 5 years or 40000 to 80000 km depending on the coolant type. Never open a hot radiator cap."
+    },
+    {
+      "id": "svc_plugs",
+      "lang": "en",
+      "title": "Spark plugs",
+      "keywords": "spark plugs ignition misfire service interval car is misfiring a lot engine sputtering when starting rough idle shaking car hard to start engine needs new ignition plugs car losing power accelerating گاड़ी جھٹکے لے رہی ہے اسپارک پلگ تبدیل کرنے ہیں गाड़ी झटका दे रही है स्पार्क प्लग बदलना है السيارة تقطع في السير تغيير شمعات الإشعال el carro da tirones cambiar bujías del carro",
+      "everyKm": 40000,
+      "text": "Copper plugs often last about 30000 to 40000 km, iridium plugs much longer. Check the manual."
+    },
+    {
+      "id": "svc_timing",
+      "lang": "en",
+      "title": "Timing belt",
+      "keywords": "timing belt cam belt service interval engine makes ticking noise time to change front belt motor needs service soon snapped belt under hood car won't start at all clicking noise from motor وقت پرانی بیلٹ بدلیں موٹر کی بیلٹ ٹٹ گئی गाड़ी की बेल्ट बदलनी है انجن اسٹार्ट نہیں ہو رہا cambiar correa del motor ruido raro en el motor",
+      "everyKm": 100000,
+      "text": "Many engines need a new timing belt at 80000 to 120000 km. A broken belt can destroy the engine, so do not postpone it. Check the manual."
+    },
+    {
+      "id": "tip_battery",
+      "lang": "en",
+      "title": "Weak battery signs",
+      "keywords": "battery slow crank dead start clicking terminals car struggles to start lights are very dim clicking sound when starting battery is totally dead slow turning key start white powder on plugs گاڑی اسٹार्ट نہیں ہو رہی بیٹری بالکل ختم ہے गाड़ी चालू नहीं हो रही लाइट्स बहुत मद्धम हैं el carro no prende bateria sin carga",
+      "text": "Slow cranking, clicking, dim lights and corroded terminals point to a weak battery or loose or dirty terminals. Clean and tighten the terminals first, then have the battery load-tested."
+    },
+    {
+      "id": "tip_overheat",
+      "lang": "en",
+      "title": "Engine overheating",
+      "keywords": "overheating temperature gauge hot steam coolant smoke coming from hood temperature gauge in red car getting too hot hot steam under bonnet engine smells very hot coolant leaking on floor گاڑی گرم ہو رہی ہے انجن سے دھواں نکل رہا ہے गाड़ी बहुत गर्म हो गई इंजन से धुआँ निकल रहा है el carro se calienta saliendo humo del motor",
+      "text": "If the temperature gauge is high, stop safely and switch the engine off. Do not open the radiator cap while hot. Low coolant, a stuck thermostat or a failed fan are common causes."
+    },
+    {
+      "id": "tip_brakenoise",
+      "lang": "en",
+      "title": "Squealing brakes",
+      "keywords": "brake squeal noise grinding pads screeching when stopping car metal scraping sound braking loud squeal on stop brakes making harsh noise grinding when pressing pedal car takes longer to stop بریک لگاتے وقت آواز بریک سے چرچراہٹ ब्रेक में आवाज़ आ रही है गाड़ी रुकते वक्त चीखती है frenos chillando fuerte ruido a fierro al frenar",
+      "text": "A high squeal often means worn brake pads. A grinding noise means the pads are finished and the discs can be damaged. Have the brakes checked soon. Brakes are safety-critical."
+    },
+    {
+      "id": "tip_checkengine",
+      "lang": "en",
+      "title": "Check engine light",
+      "keywords": "check engine light mil warning lamp orange light on dash blinking dashboard symbol engine icon stays on car computer warning light yellow motor sign lit dashboard error symbol on ڈیش بورڈ پر پیلی بتی انجن کی بتی جل رہی ہے गाड़ी में पीली बत्ती डैशबोर्ड पर लाइट जली luz de motor encendida foco parpadeando en tablero",
+      "text": "A steady light means a fault was stored; read the OBD code. A flashing light means an active misfire that can damage the catalytic converter, so reduce speed and get it checked quickly."
+    },
+    {
+      "id": "body_front_bumper",
+      "lang": "all",
+      "title": "Front bumper",
+      "keywords": "front bumper fascia bumper cover front plastic hanging loose pushed in front nose cracked front plastic part loose front cover after hit front bumper scraping ground bent plastic on front آگے کا حصہ ٹوٹ گیا بمپر لٹک رہا ہے आगे का बम्पर ढीला है गाड़ी का अगला हिस्सा दबा parachoques delantero flojo frente del carro agrietado",
+      "text": "The front bumper cover is mostly plastic and hides a metal or foam impact beam. Cracks or loose clips are common after minor knocks. Check for hidden damage behind it, such as bent mounts, parking sensor wiring or radiator and condenser damage."
+    },
+    {
+      "id": "body_back_bumper",
+      "lang": "all",
+      "title": "Rear bumper",
+      "keywords": "back bumper rear bumper rear plastic pushed in back bumper hanging down trunk won't close right sensors not working back loose rear plastic part back end got bumped پچھلا بمپر باہر ہے ڈگی بند نہیں ہو رہی पीछे का बम्पर टूटा डग्गी बंद होने में दिक्कत parachoques trasero flojo baúl no cierra bien",
+      "text": "The rear bumper cover hides an impact beam and often parking sensors. After a knock, check that the cover sits flush, the sensors still work and the boot or trunk closes evenly."
+    },
+    {
+      "id": "body_hood",
+      "lang": "all",
+      "title": "Hood (bonnet)",
+      "keywords": "hood bonnet bonnet won't click shut front cover pops open hood stuck half way bent metal front cover bonnet latch broken off front lid won't lock bonnet بند نہیں ہو رہا سامنے کا ڈھکن کھلا ہے बोनट बंद नहीं हो रहा आगे का ढक्कन खुला el capo no cierra tapa del motor abierta",
+      "text": "The hood must latch fully, and a second safety catch should hold it if the main latch fails. Dents, a bent hinge or a loose latch can stop it closing properly. Do not drive with a hood that does not latch."
+    },
+    {
+      "id": "body_door",
+      "lang": "all",
+      "title": "Doors",
+      "keywords": "front door back door door panel left door right door door won't shut right door feels stuck window won't roll down door is sagging hard to close door door alignment looks off دروازہ بند نہیں ہو رہا دروازہ جام ہو گیا ہے دروازہ ٹھیک سے بند نہیں ہوتا دروازہ خراب ہو گیا ہے باب السيارة لا يغلق الباب عاقد ولا ينطبق la puerta no cierra bien la puerta está caida",
+      "text": "Door damage often affects the hinges, the latch, the window mechanism and the side-impact beam. Check that the door closes evenly and the gaps match the neighbouring panels. A door that is hard to close can mean bent hinges."
+    },
+    {
+      "id": "body_glass",
+      "lang": "all",
+      "title": "Windshield and windows",
+      "keywords": "windshield front glass back glass window rear window chip in front glass crack on windscreen star on windshield broken front glass crack right in my view bullseye on windshield شیشے پر کٹ لگ گیا ہے فرنٹ شیشہ ٹوٹ گیا ہے سکرین پر کریک آ گیا ہے شیشے میں دراڑ ہے شرخ في الزجاج الأمامي كسر في زجاج السيارة el parabrisas está agrietado piedra rompió el vidrio",
+      "text": "Chips in the windshield can spread into cracks, especially with temperature changes. Small chips are often repairable if fixed early. A crack in the driver's view needs professional attention."
+    },
+    {
+      "id": "body_lights",
+      "lang": "all",
+      "title": "Headlights and tail lights",
+      "keywords": "headlight front light back light tail light taillight lamp headlight is flickering water inside headlight light is too dim bulb keeps blinking tail light full of water front light not bright ہیڈلائٹ میں پانی ہے لائٹ ٹمٹما رہی ہے بلب خراب ہو گیا ہے لائٹ مدہم ہو گئی ہے المصباح به ماء الضوء يرف ويهتز la luz parpadea agua dentro del foco",
+      "text": "Cracked or water-filled lamp housings, a dim beam or a flickering bulb can be a bulb, wiring, a seal or a connector fault. Working headlights and brake lights are required for safe driving."
+    },
+    {
+      "id": "body_mirror",
+      "lang": "all",
+      "title": "Mirrors",
+      "keywords": "left mirror right mirror side mirror wing mirror side mirror is loose glass is broken off mirror won't adjust hanging side mirror electric mirror dead mirror is wobbling سائیڈ مرر ہل رہا ہے سیشا ٹوٹ گیا ہے سائیڈ مرر لٹک رہا ہے مرر کام نہیں کر رہا المرايا الجانبية مهزوزة المرايا لا تعمل كهربائياً el espejo está flojo espejo lateral roto",
+      "text": "A loose, cracked or electrically dead side mirror can be a broken glass, a damaged housing or a wiring or switch fault. A loose mirror reduces visibility, so fix it soon."
+    },
+    {
+      "id": "body_wheel",
+      "lang": "all",
+      "title": "Wheels and tyres",
+      "keywords": "wheel tyre tire rim alloy steering shakes fast losing air slowly hit a curb hard tire worn unevenly wheel is bent car vibrates at speed ٹائر گھس گیا ہے پہیہ ٹیڑھا ہو گیا ہے گاڑی کانپتی ہے تیز چلنے پر ہوا نکل رہی ہے الإطار مائل السيارة تهتز على السرعة la rueda está doblada el volante vibra",
+      "text": "Check wheels for bends, cracks, curb damage and uneven tyre wear. A bent rim can cause vibration at speed and slow air loss. Uneven wear can point to alignment or suspension problems."
+    },
+    {
+      "id": "body_trunk",
+      "lang": "all",
+      "title": "Trunk, tailgate and boot",
+      "keywords": "trunk tailgate boot liftgate boot won't latch trunk won't stay up water in the back tailgate won't close wet carpet in trunk boot is leaking ڈگی بند نہیں ہو رہی پچھلا دروازہ نہیں رکتا ڈگی میں پانی آ گیا ہے پیچھے سے پانی لیک ہے شنطة السيارة لا تغلق تسريب مماء في الصندوق la cajuela no cierra agua en la cajuela",
+      "text": "If the trunk or tailgate does not close fully, check the latch, the strikers and the hinges or gas struts. Water inside the boot can come from worn seals or a leaking tail light."
+    },
+    {
+      "id": "body_fender",
+      "lang": "all",
+      "title": "Fender, quarter panel and rocker panel",
+      "keywords": "fender wing quarter panel rocker panel sill rust near the wheel dent on side panel paint is bubbling scratch above tire metal is rusting out bump on side of car زنگ لگ گیا ہے سائیڈ پر ڈینٹ ہے پینٹ خراب ہو رہا ہے ٹائر کے اوپر زنگ صدأ في هيكل السيارة تجسيم وصدمة في الجنب óxido en la rueda golpe en la salpicadera",
+      "text": "These panels cover the wheel arches and the sides of the car. Rust near the wheel arches and sills can spread behind the paint, so treat early. Dents here can hide bent structure after a collision."
+    },
+    {
+      "id": "body_grille",
+      "lang": "all",
+      "title": "Grille and roof",
+      "keywords": "grille roof license plate number plate broken front mesh missing plastic slats hole in front grill roof is leaking water water dripping from top loose roof trim آگے والی جالی ٹوٹ گئی ہے چھت سے پانی ٹپک رہا ہے فرنٹ گریل ٹوٹ گئی چھت کی سیل خراب ہے شبكة السيارة مكسورة تسريب من سقف السيارة la parrilla está rota goteras en el techo",
+      "text": "The grille protects the radiator and condenser and lets air through. Broken grille slats can let debris hit the radiator. Roof damage can mean leaks around seals or trim."
+    },
+    {
+      "id": "dmg_dent",
+      "lang": "all",
+      "title": "Dent",
+      "keywords": "dent dented dints pushed in metal spot something hit my door body panel got pushed in ugly hole in door bump on car side metal got pressed in ڈور اندر سے دب گیا گاड़ी پر اندر کی طرف گھساؤ दरवाजा अंदर दब गया है गाड़ी पर गड्ढा सा पड़ गया طبع مطفأة في الباب انبعاج في جسم السيارة golpe en la puerta la lata esta undida",
+      "text": "A dent is a pushed-in area of the panel. Small dents with unbroken paint are often fixed by paintless dent repair. Sharp creases, stretched metal or cracked paint usually need bodywork. Check behind the panel for hidden damage."
+    },
+    {
+      "id": "dmg_scratch",
+      "lang": "all",
+      "title": "Scratch",
+      "keywords": "scratch scratched scuff scrape line on paint surface key mark on door something scraped my paint thin mark on side ugly line on car paint got scraped off گاड़ी پر لکیر پڑ گئی رنگ پر کھرچ کا نشان गाड़ी पर खरोंच लग गई पेंट पर लाइन आ गई خربشة على الدهان خدش في البوية rayón en la pintura marca de llave",
+      "text": "Light scratches only in the clear coat can often be polished out. If you can feel the scratch with a fingernail, or you see primer or bare metal, it needs paint, because bare metal will rust."
+    },
+    {
+      "id": "dmg_cracked",
+      "lang": "all",
+      "title": "Cracked part",
+      "keywords": "crack cracked cracking split broken plastic part split in bumper crack on front light broken glass window split piece on front crack in plastic cover بمپر میں دراڑ آ گئی ٹوٹا ہوا پلاسٹک کا حصہ बंपर में दरार आ गई प्लास्टिक का हिस्सा टूटा كسر في الصدام شرخ في الزجاج pieza rota enfrente grieta en el parachoques",
+      "text": "A cracked plastic part such as a bumper or lamp housing usually needs replacing or professional plastic repair. A cracked windshield, wheel or suspension part is a safety issue. Do not drive with a cracked wheel or suspension part."
+    },
+    {
+      "id": "dmg_corrosion",
+      "lang": "all",
+      "title": "Corrosion (rust)",
+      "keywords": "corrosion rust rusty rusting red spots on metal brown stuff on bottom metal looks eaten away orange dust on body car is turning brown rusty spots appearing گاड़ी کو زنگ لگ گیا سرخ دھبے لوہے پر गाड़ी में जंग लग गया लोहे पर भूरा रंग صدأ في الهيكل تآكل المعدن óxido en el coche partes con herrumbre",
+      "text": "Surface rust can be sanded, treated and repainted. Rust that has bubbled the paint or made holes has spread under the surface and needs bodywork. Rust on brake lines, suspension mounts or structural parts is a safety problem and needs a mechanic."
+    },
+    {
+      "id": "dmg_flaking",
+      "lang": "all",
+      "title": "Flaking paint",
+      "keywords": "flaking peeling paint lacquer clear coat paint is peeling off color coming off in flakes shiny coat is peeling paint falling off in sheets top coat is chipping color is sliding off رنگ اکھڑ رہا ہے پپڑی بن کر رنگ اتر رہا पेंटपपड़ी बनकर उतर रहा رنگ چھوٹ رہا ہے تقشر البوية الطلاء يتقشر la pintura se despega se cae la pintura",
+      "text": "Peeling clear coat or flaking paint is often caused by sun, poor earlier paint work or rust underneath. Unprotected metal will rust, so the area needs sanding, priming and repainting."
+    },
+    {
+      "id": "dmg_paint_chip",
+      "lang": "all",
+      "title": "Paint chip",
+      "keywords": "paint chip chipped stone chip small dot of missing paint little stone mark tiny spot with no paint pebble chipped my paint small bare metal dot little paint missing spot رنگ کا چھوٹا سا حصہ اڑا پتھر لگنے سے رنگ اترا छोटा सा रंग उکھڑ گیا पत्थर से पेंट निकला نقرة في الدهان تقشير صغير في البوية chispazo en la pintura pedacito de pintura sin color",
+      "text": "Stone chips expose primer or metal and can start rust. Touch-up paint after cleaning the chip helps. Deep or many chips on the front panels need a repaint of the area."
+    },
+    {
+      "id": "dmg_broken_missing",
+      "lang": "all",
+      "title": "Broken or missing part",
+      "keywords": "broken part missing part broken missing missing piece from side broken light cover something fell off outside missing plastic cover broken side mirror piece piece fell off door کوئی حصہ غائب ہے ٹوٹا ہوا یا غائب حصہ کوئی چیز ٹوٹ کر گر گئی पार्ट गायब है قطعة مفقودة جزء مكسور أو ضائع pieza rota o perdida falta una parte",
+      "text": "A broken or missing trim, clip, light or mirror part should be replaced with a matching part. Missing parts near the engine, wheels or brakes can be a safety risk, so inspect the area for further damage."
+    },
+    {
+      "id": "user_RhmqQGAT",
+      "lang": "en",
+      "title": "belt",
+      "keywords": "belt engine belt makes noise squealing sound when starting rubber band under hood squeaks car engine is whistling loud squeak from engine belt is making noise انجن سے چرچراہٹ کی آواز بیلٹ شور مچا رہی ہے इंजन से आवाज आ रही है बेल्ट आवाज़ कर रही है صوت صرير من المحرك سير المحرك يصدر صوت la correa suena ruido chirriante del motor",
+      "text": "Hello! Because you only mentioned \"belt,\" I am not quite sure which belt you are asking about (serpentine belt, timing belt, seatbelt, etc.) or what problem you are experiencing. However, assuming you mean an under-the-hood belt that is making noise (like a squealing sound) or looks worn, here is how we can look at it safely. ### What to Check First (Cheapest and Safest) 1. **Visual Inspection (Free):** * **Safety First:** Make sure the engine is **completely off**, the keys are out of the ignition, and the engine is cool so you don't burn your hands. * Look at the rubber belts under the hood "
+    },
+    {
+      "id": "user_Ar4FzwX8",
+      "lang": "en",
+      "title": "[photo]",
+      "keywords": "[photo] found a random metal piece what is this mystery object found this under my seat strange thing fell out unknown metal part in car found a tiny metal cap کوئی نامعلوم دھاتی چیز ملی ہے گاڑی میں یہ کیا گر گیا अचानक कोई धातु का टुकड़ा मिला गाड़ी के अंदर यह क्या है قطعة معدنية غريبة في السيارة وجدت هذا الشيء تحت المقعد encontré una pieza metálica extraña qué es este objeto misterioso",
+      "text": "I am sorry, but the photo is very blurry and hard to identify clearly. It looks like a small metallic or mesh object, but it is impossible to tell if it is a car part (like a filter screen or a cap) or a personal item. Because I cannot clearly see what the object is or what vehicle part it might belong to, I am unsure what could be wrong with it or your car. Could you please share a clearer, well-lit photo and let me know where this was found on or near the vehicle? That will help me give you much better advice on what to check first!"
+    },
+    {
+      "id": "user_AYyrBji2",
+      "lang": "en",
+      "title": "sound of shock so sorb",
+      "keywords": "sound of shock so sorb bumpy ride and hitting bumps creaking noise over speed bumps rattling sound going over holes car bounces a lot now knocking sound from underneath squeaking when going over bumps گاڑی بہت زیادہ اچھلتی ہے گڑھوں میں گاڑی سے آواز آتی ہے गाड़ी बहुत ज्यादा उछल रही है खराब रास्तों पर खटर-पटर आवाज صوت طقطقة عند المطبات السيارة تهتز بقوة في الحفر el coche reza mucho ruido extraño al pasar baches",
+      "text": "It sounds like you are hearing a noise related to your shock absorbers or suspension! Clunks, rattles, or squeaks from the suspension are pretty common, especially as cars get older or drive over bumpy roads. Here are the possible causes in simple words, starting with the cheapest and safest things for you to check first: ### What to Check First (Cheapest and Safest) 1. Loose items in the trunk or cabin: • Why: Sometimes things rolling around in the trunk, a spare tire that isn't bolted down tight, or items in the glove box sound exactly like a bad shock absorber when you hit a bump. • Check: "
+    },
+    {
+      "id": "user_gaU7JjFT",
+      "lang": "en",
+      "title": "chain belt",
+      "keywords": "chain belt rubber band under the hood broken engine band front engine strap broken noisy loop under hood snapped rubber loop engine rubber ring broken انجن کے نیچے والا ربڑ بینڈ گاڑی کا ربڑ والا پٹہ इंजन के नीचे का रबर बैंड गाड़ी की रबर वाली पट्टी حزام المطاط تحت غطاء المحرك قطع سير المحرك الرئيسي banda de goma rota correa del motor rota",
+      "text": "Hello! I would be happy to help, but \"chain belt\" can mean a few different things depending on your car. Could you please clarify what you mean? For example: • Are you talking about a timing chain (the metal chain inside the engine that keeps the internal parts moving together)? • Are you talking about a serpentine belt or drive belt (the rubber belt you can see when you open the hood that runs things like the alternator and AC)? • Or does your car have a CVT transmission belt/chain? Also, what is your car doing? Is it making a rattling noise, squealing, or having trouble running? Once you let"
+    },
+    {
+      "id": "user_uy3MvLYN",
+      "lang": "ur",
+      "title": "پانی",
+      "keywords": "پانی water leaking under the car engine is overheating fast where is water going wet spot under the engine radiator is empty again ac is leaking water inside گاڑی میں پانی ختم ہو رہا ہے انجن بہت زیادہ گرم ہو گیا ہے गाड़ी का पानी खत्म हो रहा है इंजन बहुत ज्यादा गर्म है تسريب ماء تحت السيارة ارتفاع حرارة المحرك ونقص الماء el coche pierde agua el motor se calienta mucho",
+      "text": "آپ نے صرف \"پانی\" لکھا ہے، اس لیے مجھے پوری طرح سمجھ نہیں آئی کہ آپ گاڑی میں پانی کے کس مسئلے کے بارے میں پوچھ رہے ہیں۔ غالباً آپ کا مطلب گاڑی کے ریڈی ایٹر (Radiator) میں پانی کم ہونا، انجن کا گرم ہونا، یا اے سی (AC) سے پانی ٹپکنا ہو سکتا ہے۔ چونکہ میں ایک محتاط مکینک کا مددگار ہوں، اس لیے میں آپ کو کچھ آسان اور سستے چیک بتاتا ہوں جو آپ خود کر سکتے ہیں: پہلے کیا چیک کریں (سب سے آسان اور مفت/سستے طریقے): 1. پانی کا لیول چیک کریں (جب انجن ٹھنڈا ہو): • گاڑی کا بونٹ کھولیں اور کولنٹ/پانی کی بوتل (Overflow tank) میں پانی کا لیول دیکھیں۔ • احتیاط: گرم انجن کا ڈھکن کبھی نہ کھولیں، ورنہ ابلتا ہوا پانی "
+    },
+    {
+      "id": "user_ziCgBpm3",
+      "lang": "en",
+      "title": "wheel",
+      "keywords": "wheel steering feels very loose tire looks totally flat strange bumping while driving wheel is making weird noises car shakes at high speed flat rubber on the road ٹائر بالکل بیٹھ گیا ہے گاڑی کا پہیہ لچک رہا ہے टायर की हवा निकल गई है गाड़ी का पहिया हिल रहा है الإطار فارغ من الهواء عجلة القيادة تهتز بقوة la rueda está desinflada el volante tiembla mucho",
+      "text": "Hello! Since your question just says \"wheel,\" it could mean a few different things—like a strange noise, a vibration, a flat tire, or something feeling loose. To help you figure it out, let’s start with the easiest, cheapest, and safest things you can check yourself right now. ### 1. Check the Tire Pressure (Cheapest & Easiest) • What could be wrong: Low tire pressure can make the car pull to one side, feel sluggish, or make a weird humming noise. • What to do: Use a tire pressure gauge (or stop by a gas station air pump) to check if all four tires are inflated to the correct pressure listed o"
+    },
+    {
+      "id": "user_iNCVD8Nu",
+      "lang": "en",
+      "title": "[photo]",
+      "keywords": "[photo] ripped cloth inside car broken seat belt strap torn fabric on seat loose threads in interior damaged strap in back ripped webbing on door سیٹ کی ٹوٹی ہوئی پٹی اندر سے کپڑا پھٹ گیا ہے सीट की टूटी हुई पट्टी अंदर से कपड़ा फट गया है حزام مقعد مقطوع قماش تالف داخل السيارة cinturón de seguridad roto tela rota por dentro",
+      "text": "Based on the provided image, it is very difficult to tell what part of a vehicle is being shown, as the photo is blurry and seems to focus on straps, rope, or possibly interior webbing rather than a clear car component. To be honest, I am completely unsure what I am looking at in this picture. Because the image is unclear, I cannot identify any specific damage or issue with the car."
+    },
+    {
+      "id": "user_QopUIcmf",
+      "lang": "en",
+      "title": "belt noise",
+      "keywords": "belt noise loud squealing under the hood chirping noise when starting car screeching sound from engine area rubber squeaking when accelerating high pitched noise from front engine makes bird noises انجن سے چیخنے کی آواز گاڑی شروع کرتے ہی شور इंजन से चीखने की आवाज गाड़ी स्टार्ट करते वक्त शोर صوت صرير مزعزع من المحرك صوت صفير تحت غطاء المحرك chirrido fuerte bajo el capó ruido de goma al acelerar",
+      "text": "Belt noise—usually a squeal, chirp, or squeak coming from under the hood—is a very common car issue. It usually means a rubber drive belt (often called the serpentine belt) is slipping, wearing out, or the parts that keep it tight are getting tired. Here are the possible causes in simple words: 1. A worn-out or stretched belt: Over time, rubber gets hard, cracks, or stretches out so it doesn't grip the pulleys tightly anymore. 2. A sticky or failing pulley: The belt spins around several wheels (pulleys) like the alternator or water pump. If one of those wheels has a bad bearing and is hard to "
+    },
+    {
+      "id": "user_olvRhVQA",
+      "lang": "en",
+      "title": "[photo]",
+      "keywords": "[photo] car sitting in the dirt blue car in sandy place parked in the desert front of my blue car car looks clean outside blue hatchback outdoors photo ریت میں کھڑی نیلی گاڑی صرف ایک صاف ستھری گاڑی रेत में खड़ी नीली गाड़ी साफ-सुथरी नीली कार की फोटो سيارة زرقاء في الصحراء صورة سيارة نظيفة من الخارج coche azul en la arena foto de mi coche limpio",
+      "text": "Based on a quick look at the photo, the car appears to be parked in a desert landscape. However, the image is taken from a distance and shows the front three-quarters of a clean blue hatchback in good overall condition. I am unsure if there is any actual mechanical or cosmetic damage visible in this particular shot, as it looks completely normal and intact."
+    },
+    {
+      "id": "user_5EocrS76",
+      "lang": "en",
+      "title": "spring",
+      "keywords": "spring Toyota vitz 2007 car makes a clunking noise one corner is sitting lower hearing strange banging noises car sagging on one side something feels broken underneath bumpy ride and strange sounds اچانک گاڑی سے کٹ کٹ کی آواز گاڑی ایک طرف سے نیچے ہے گاड़ी से आवाज आ रही है गाड़ी एक तरफ झुक गई है صوت طقطقة من تحت السيارة السيارة مائلة من جهة واحدة el carro suena feo abajo el coche esta mas bajo",
+      "text": "Toyota vitz 2007: Hey there, sounds like you are dealing with a suspension spring issue on your ride. When a spring acts up, you might hear clunking noises or notice the car sitting lower on one corner. Let us start with the easiest and cheapest check by looking underneath the car with a flashlight to see if you spot any broken metal coils or fluid leaking from the shocks. Next, take a quick peek at your tires to check if they are wearing out unevenly, which often happens when the suspension is out of whack. Sometimes it is just a loose plastic liner or a small pebble making strange noises near the wheel well. "
+    },
+    {
+      "id": "user_ghaLoYPs",
+      "lang": "en",
+      "title": "[photo]",
+      "keywords": "[photo] Toyota vitz 2007 big dent in the door body panel pushed inward metal is smashed in hit a pole and dented ugly bump on the side car body is pushed in گاڑی پر بہت بڑا ڈینٹ ہے دروازہ اندر کی طرف دب گیا ہے गाड़ी की बॉडी पर डेंट है दरवाजा अंदर की तरफ दब गया تطبيجة كبيرة في باب السيارة الصاج معدوم ومطبق للخارج el carro esta golpeado aqui tiene un rayon y abolladura",
+      "text": "Toyota vitz 2007: Hello there, friend. I am taking a look at your photo now. I can see a big dent right on the metal body panel here. To check things out safely and for free, just run your hand gently over the area to feel how deep the push really is. Sometimes a heavy bump or a tight parking squeeze can cause this kind of damage. I am not entirely sure if the paint is scratched or cracked underneath that cloth strap, so be careful looking closer. Since body panels help protect your car and keep its shape, you should take it to a professional auto body shop to get it fixed right."
+    },
+    {
+      "id": "user_DinaWMV-",
+      "lang": "en",
+      "title": "[photo]",
+      "keywords": "[photo] Toyota vitz 2007 accidentally sent the wrong picture took a picture of food uploaded a random photo sent a photo of jugs wrong image was sent accidentally uploaded table picture غلط تصویر اپ لوڈ ہو گئی یہ کھانے کی تصویر ہے गलत फोटो भेज दी मैंने यह खाने की तस्वीर है أرسلت الصورة الخطأ بالغلط صورت بالغلط طعام أو طاولة mande la foto equivocada esta es una foto erronea",
+      "text": "Toyota vitz 2007: Well now, friend, I am looking closely at your new photo here. To be honest, I do not see any car parts at all in this picture. It looks like you are just showing me a plastic jug sitting on a patterned bed or table with some food wrappers. I am not entirely sure why this photo was sent, since there is no vehicle or car trouble to check. If you did mean to snap a picture of your ride, try taking another one outside in good light. Drop me a line when you have a car question ready and we can check it together."
+    }
+  ]
 }
