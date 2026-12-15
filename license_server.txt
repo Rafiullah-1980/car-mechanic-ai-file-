@@ -1,1 +1,1 @@
-https://lover-highland-holdings-vista.trycloudflare.com
+https://api.trycloudflare.com
